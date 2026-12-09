@@ -1,6 +1,6 @@
 ---
 layout: project
-title: MAE 2020 Porfolio Problem
+title: MAE 2020 Portfolio Problem
 description: Portfolio Problem
 technologies:
 featured: false   # change to true to always show this project on your home page
