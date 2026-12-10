@@ -32,7 +32,7 @@ Using the loads I calculated using Method of Joints, I chose a material and trus
 
 ![Part C calculations]({{ '/assets/images/next1.jpg' | relative_url }})
 ![Part C calculations]({{ '/assets/images/next2.jpg' | relative_url }})
-![Part C calculations]({{ '/assets/images/next3.jpg' | relative_url }})
+![Part C     ]({{ '/assets/images/next3.jpg' | relative_url }})
 
 Design 2 cuts mass by abbout 34% and meets all the requirements of factor of safety and deflection. I recommend design 2, and to make this more economical changing the compressions members would be recommended. Thus a smaller section would require stiffer material.
 
