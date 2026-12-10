@@ -28,13 +28,16 @@ I used Method of Joints to find all the unknown loads on the truss, analyzing on
 
 Using the loads I calculated using Method of Joints, I chose a material and truss shape (cross sectional area).
 
-**Part C: System Performance**
+**Design 2**
 
-![Part C calculations]({{ '/assets/images/partC.jpg' | relative_url }})
+![Part C calculations]({{ '/assets/images/next1.jpg' | relative_url }})
+![Part C calculations]({{ '/assets/images/next2.jpg' | relative_url }})
+![Part C calculations]({{ '/assets/images/next3.jpg' | relative_url }})
 
-**Part D: Engineering Evaluation**
-
-![Part D calculations]({{ '/assets/images/partD.jpg' | relative_url }})
+Design 2 cuts mass by abbout 34% and meets all the requirements of factor of safety and deflection. I recommend design 2, and to make this more economical changing the compressions members would be recommended. Thus a smaller section would require stiffer material.
 
 **AI Documentation**
+
 Here is the documentation of prompts and responses used with generative AI. The usage of AI was mostly to create a workflow around each iteration of the design (such as knowing which important diagrams to include) and making sure my work is correct.
+
+https://claude.ai/share/1f95de20-96a7-4097-91ea-f850e98cde66
