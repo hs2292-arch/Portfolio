@@ -2,7 +2,7 @@
 layout: project
 title: MAE 2020 Portfolio Problem
 description: Portfolio Problem
-technologies:
+technologies: 
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
